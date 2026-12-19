@@ -1,88 +1,120 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+GPLv3-NC Custom License (GPL-3.0-NC-CUSTOM-1.0)
+SPDX-License-Identifier: LicenseRef-GPL-3.0-NC-CUSTOM-1.0
 
 Copyright (c) 2026 Xnmk029
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+NOTICE
+This is a custom source-available license inspired by GNU GPL v3.0.
+It is not the GNU General Public License, is not published or endorsed by
+the Free Software Foundation, and is not an OSI-approved Open Source
+license. The terms below control the Work. Where another document or
+license is incorporated by reference, this license controls in the event
+of conflict.
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
-   portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded Party is void.
+1. DEFINITIONS
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+"Work" means the files, code, artwork, model data, documentation,
+configuration, and other material distributed with this notice.
 
-   (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
+"Source Code" means the preferred form of the Work for making
+modifications. "Object Code" means any non-source form.
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
+"Modify" means to copy from or adapt all or part of the Work in a way
+that requires copyright permission. "Modified Work" means the resulting
+Work.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+"Commercial Purpose" means a purpose primarily intended for commercial
+advantage or monetary compensation. It includes:
+(a) selling, licensing, renting, or offering the Work or a Modified Work
+for a fee;
+(b) providing a paid product, service, hosted service, or consulting
+service that incorporates the Work;
+(c) using the Work by, for, or inside a for-profit business to obtain
+business advantage, revenue, or cost savings; and
+(d) using the Work in advertising, sponsorship, paid distribution, or
+other monetized activity.
+A use is commercial even when the Work itself is free if the use
+provides a commercial advantage or is part of a commercial activity.
 
-   (d) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded Party to the maximum extent permitted by
-       law, and all remaining provisions remain in full effect.
+"Non-Commercial Purpose" means personal, educational, hobby, independent
+research, or non-profit use that is not a Commercial Purpose.
 
-3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.
+"You" means the person or organization exercising rights under this
+license.
+
+2. NON-COMMERCIAL LICENSE GRANT
+
+Subject to this license, the copyright holder grants You a worldwide,
+royalty-free, non-exclusive license to use, run, copy, study, modify, and
+convey the Work and Modified Works solely for Non-Commercial Purposes.
+
+This license grants no permission for a Commercial Purpose. In particular,
+You may not sell, offer for sale, rent, commercially sublicense, provide
+the Work as a paid service, or use the Work for commercial advantage
+without a separate written license from the copyright holder.
+
+The Work may be used with independent tools and services for a
+Non-Commercial Purpose, provided that this does not grant those tools or
+services a license to the Work beyond the rights in this license.
+
+3. SOURCE AND DISTRIBUTION CONDITIONS
+
+When You convey the Source Code or a Modified Work, You must:
+(a) keep this license and all existing copyright, attribution, warranty,
+and license notices;
+(b) state in a prominent notice that You modified the Work and include
+the date of each material modification; and
+(c) license the entire Modified Work under this same license.
+
+When You convey Object Code, You must also provide the corresponding
+Source Code under the preceding conditions, or provide a written offer
+valid for at least three years to provide that Source Code at no more
+than the reasonable cost of fulfilling the request.
+
+You may charge a reasonable cost for the physical act of conveying a
+copy. That charge does not grant permission for a Commercial Purpose.
+
+You may not remove, weaken, or bypass the Non-Commercial restriction, or
+grant a recipient broader rights than this license grants. Any purported
+sublicense or additional term that permits a Commercial Purpose is void.
+
+4. THIRD-PARTY MATERIAL
+
+This license applies only to material for which the copyright holder has
+the right to grant these terms. Third-party material, upstream work, and
+separately identified files remain subject to their own notices and
+licenses. Nothing in this license relicenses material that the copyright
+holder does not control.
+
+5. PATENT AND TERMINATION
+
+Each contributor grants a non-exclusive, worldwide, royalty-free patent
+license to make, use, and modify that contributor's contribution only
+for acts permitted by this license. If You initiate patent litigation
+against a party alleging that the Work or a contribution infringes a
+patent, the patent license and all rights under this license terminate.
+
+Your rights terminate automatically if You violate this license. If You
+receive written notice of an unintentional violation and cure it within
+30 days, your rights are reinstated unless the copyright holder gives
+final notice of termination.
+
+6. NO WARRANTY AND LIMITATION OF LIABILITY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT
+SHALL ANY COPYRIGHT HOLDER OR CONTRIBUTOR BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM OR RELATED TO THE WORK OR ITS
+USE.
+
+7. INTERPRETATION
+
+If any provision is held unenforceable, it shall be enforced to the
+maximum extent permitted by law and the remaining provisions shall
+remain in effect. Any ambiguity must be interpreted consistently with
+the Non-Commercial restriction and the requirement that Modified Works
+remain under this license.
+
+For a commercial license or written permission outside these terms,
+contact the copyright holder.
