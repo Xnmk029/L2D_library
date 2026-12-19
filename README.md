@@ -7,7 +7,7 @@ Live2D 模型、VTube Studio 运行资源、Cubism 工程与纹理实验集
 [![Live2D](https://img.shields.io/badge/Live2D-moc3-2563EB?style=flat-square)](#模型目录)
 [![VTube Studio](https://img.shields.io/badge/VTube_Studio-Runtime-475569?style=flat-square)](#安装到-vtube-studio)
 [![Git LFS](https://img.shields.io/badge/Storage-Git_LFS-334155?style=flat-square)](#获取模型)
-[![License](https://img.shields.io/badge/License-GPL--3.0-64748B?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [模型目录](#模型目录) · [工程源文件](#cubism-工程源文件) · [获取模型](#获取模型) · [安装使用](#安装到-vtube-studio) · [纹理实验](#像素化纹理) · [问题反馈](https://github.com/Xnmk029/L2D_library/issues)
 
@@ -233,7 +233,7 @@ L2D_library/
 
 ## 许可
 
-仓库沿用已有的 GNU General Public License v3.0，完整条款见 [LICENSE](LICENSE)。
+本仓库使用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。该协议允许复制、修改、发布、分发、再许可和销售，但对 Anthropic, PBC 及其关联实体保留明确排除条款。该协议属于 source-available 自定义协议，完整条款见 [LICENSE](LICENSE)。
 
 ## 相关项目
 
